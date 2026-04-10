@@ -1,0 +1,36 @@
+/* --- GLOBAL STYLES --- */
+:root {
+    --primary-blue: #0055ff;
+    --text-main: #1a1a1a;
+    --text-gray: #666;
+    --bg-light: #f7f9fc;
+    --white: #ffffff;
+    --shadow: 0 4px 15px rgba(0,0,0,0.1);
+    --radius: 12px;
+}
+
+* { box-sizing: border-box; 
+      margin: 0; 
+      padding: 0; 
+      font-family: 'Segoe UI', Arial, sans-serif; }
+
+body { background-color: var(--bg-light);
+       
+       color: var(--text-main); 
+       line-height: 1.6; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

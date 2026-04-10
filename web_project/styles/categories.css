@@ -1,0 +1,40 @@
+/* --- CATEGORIES --- */
+
+
+.categories { display: flex;
+   gap: 10px; 
+   margin-top: 40px; 
+   overflow-x: auto; 
+   padding-bottom: 10px; }
+
+
+.cat-btn { 
+    background: var(--white); 
+    border: 1px solid #ddd; 
+    padding: 10px 20px; 
+    border-radius: 30px; 
+    cursor: pointer; 
+    font-weight: 600;
+    white-space: nowrap; 
+    transition: 0.2s;  
+    transition: color 0.2s, border-color 0.03s , background-color 0.2s;    }
+
+.cat-btn:hover{
+
+    color:var(--primary-blue) ;
+    border-color: var(--primary-blue);
+
+}
+
+
+
+
+.cat-btn.active {
+    background: var(--primary-blue);
+    color: var(--white);
+    border-color: var(--primary-blue);
+}
+
+
+
+.result-title { margin: 30px 0 20px; font-size: 1.5rem; }

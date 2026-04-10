@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DZ Booking</title>
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/navbar.css">
+    <link rel="stylesheet" href="styles/hero-search.css">
+    <link rel="stylesheet" href="styles/grid-cards.css">
+    <link rel="stylesheet" href="styles/categories.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+
+</head>
+<body>
+
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo"> <img src="icons/hotel.svg" class="hotel_icon"> DZ Booking</div>
+            <ul class="nav-links">
+                <li ><a class="nav-words" href="#">Home</a></li>
+                <li ><a class="nav-words" href="#">My Bookings</a></li>
+                <li ><a class="nav-words" href="#">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+
+    <header class="hero">
+
+        <div class="container hero-text">
+            <h1>Find your perfect stay in Algeria</h1>
+            <p>Hotels, apartments, resorts, and villas across the country</p>
+        </div>
+
+
+
+        <!-- SEARCH BAR -->
+
+        <div class="container">
+            <div class="search-box">
+                <div class="search-inputs">
+                    <div class="input-group">
+                        <label><img class="img9" src="icons/location.svg"> Wilaya</label>
+                        <select class="box1" id="wilayaSelect">
+                            <option value="all">All Wilayas</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label><img class="img9" src="icons/location.svg"> City</label>
+                        <input class="box1" type="text" id="cityInput" placeholder="City...">
+                    </div>
+                    <div class="input-group">
+                        <label><img class="img9" src="icons/date.svg"> Check-in</label>
+                        <input class="box1" type="date" id="checkIn">
+                    </div>
+                    <div class="input-group">
+                        <label><img class="img9" src="icons/date.svg"> Check-out</label>
+                        <input class="box1" type="date" id="checkOut">
+                    </div>
+                    <div class="input-group">
+                        <label><img class="img9" src="icons/guest.svg"> Guests</label>
+                        <select class="box1" id="guestSelect"></select>
+                    </div>
+                </div>
+                <button class="search-btn" id="searchBtn"> 
+                    <img src="icons/serch.svg" class="serch-icon"> Search
+                </button>
+            </div>
+        </div>
+
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+
+
+    <main class="container">
+        
+        <!-- CATEGORY FILTERS -->
+
+        <div class="categories">
+            <button class="cat-btn"><img src="" > All</button>
+            <button class="cat-btn"><img src="" > Hotels</button>
+            <button class="cat-btn"><img src="" > Apartments</button>
+            <button class="cat-btn"><img src="" > Resorts</button>
+            <button class="cat-btn"><img src="" > Villas</button>
+        </div>
+
+        <h2 class="result-title"><span id="property-count">6</span> properties found</h2>
+
+
+        <!-- PROPERTY GRID -->
+
+
+        <div class="property-grid">
+            
+            <!-- Card 1 -->
+
+            <div class="card">
+                <div class="img-container">
+                    <span class="badge">Hotel</span>
+                    <img class="img" src="images/img1.jpg" alt="Hotel">
+                </div>
+                <div class="card-body">
+                    <h3 class="title">Grand Hotel Alger</h3>
+                    <p class="location">📍 Algiers Center, Algiers</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="price">15 000 <span>DZD / night</span></p>
+                </div>
+            </div>
+
+
+            <!-- Card 2 -->
+
+            <div class="card">
+                <div class="img-container">
+                    <span class="badge">Apartment</span>
+                    <img class="img" src="images/img2.jpg" alt="Apartment">
+                </div>
+                <div class="card-body">
+                    <h3 class="title">Modern Residence Oran</h3>
+                    <p class="location">📍 Es Senia, Oran</p>
+                    <div class="stars">⭐⭐⭐⭐☆</div>
+                    <p class="price">8 500 <span>DZD / night</span></p>
+                </div>
+            </div>
+            
+
+            <!-- Card 3 -->
+
+            <div class="card">
+                <div class="img-container">
+                    <span class="badge">Resort</span>
+                    <img class="img" src="images/img3.jpg" alt="Resort">
+                </div>
+                <div class="card-body">
+                    <h3 class="title">Azure Beach Resort</h3>
+                    <p class="location">📍 Tipaza, Tipaza</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="price">22 000 <span>DZD / night</span></p>
+                </div>
+            </div>
+
+
+            <!-- Card 4 -->
+
+            <div class="card">
+                <div class="img-container">
+                    <span class="badge">Villa</span>
+                    <img class="img" src="images/img4.jpg" alt="Villa">
+                </div>
+                <div class="card-body">
+                    <h3 class="title">Mediterranean Villa</h3>
+                    <p class="location">📍 Seraidi, Annaba</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="price">35 000 <span>DZD / night</span></p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+
+            <div class="card">
+                <div class="img-container">
+                    <span class="badge">Hotel</span>
+                    <img class="img" src="images/img5.jpg" alt="Hotel">
+                </div>
+                <div class="card-body">
+                    <h3 class="title">Constantine Boutique Hotel</h3>
+                    <p class="location">📍 Constantine Center, Constantine</p>
+                    <div class="stars">⭐⭐⭐⭐☆</div>
+                    <p class="price">11 000 <span>DZD / night</span></p>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+
+            <div class="card">
+                <div class="img-container">
+                    <span class="badge">Resort</span>
+                    <img class="img" src="images/img6.jpg" >
+                </div>
+                <div class="card-body">
+                    <h3 class="title">Setif Grand Resort</h3>
+                    <p class="location">📍 Setif, Setif</p>
+                    <div class="stars">⭐⭐⭐⭐☆</div>
+                    <p class="price">16 000 <span>DZD / night</span></p>
+                </div>
+            </div>
+
+        </div>
+
+
+    </main>
+
+    <div class="credits-section">
+        <div class="credits">All credits belong to <span class="copy-right">&copy;</span>Dz Booking.</div>
+    </div>
+    
+    <script src="logics/category-filter.js"></script>
+    <script src="logics/serch-bar.js"></script>
+
+</body>
+
+</html>
